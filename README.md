@@ -128,7 +128,7 @@ http://localhost:8000
 Sign in using one of the sample accounts:
 
 
-Role	
+Roles	
 Username	
 Password 
 Teacher	
