@@ -45,3 +45,54 @@ Filter Submissions	Allows teachers to filter submissions according to students, 
 
 Submission Notification	Notifies teachers when students submit their activities.	[Developer Name]
 Feedback Notification	Notifies students when teachers provide feedback on their submissions.	[Developer Name]
+
+
+
+6. Feedback and Evaluation
+Feature Name	Short Description	Assigned Developer
+Provide Feedback	Allows teachers to write comments and suggestions on submitted activities.	[Developer Name]
+View Feedback	Allows students to read the feedback provided by their teachers.	[Developer Name]
+Assign Grades	Allows teachers to provide scores or grades for submitted activities.	[Developer Name]
+Review Submission	Allows teachers to mark student activities as reviewed.	[Developer Name]
+7. Notifications and Announcements
+Feature Name	Short Description	Assigned Developer
+New Task Notification	Notifies students when a new classroom activity is assigned.	[Developer Name]
+Deadline Reminder	Reminds students about upcoming task deadlines.	[Developer Name]
+Submission Notification	Notifies teachers when students submit their activities.	[Developer Name]
+Feedback Notification	Notifies students when teachers provide feedback on their submissions.	[Developer Name]
+8. General System Features
+Feature Name	Short Description	Assigned Developer
+User-Friendly Interface	Provides a simple, organized, and easy-to-navigate interface.	[Developer Name]
+Responsive Design	Allows the system to work on desktops, tablets, and mobile devices.	[Developer Name]
+Data Management	Organizes and stores user accounts, tasks, submissions, and feedback.	[Developer Name]
+Data Validation	Checks user inputs to prevent incomplete or invalid information.	[Developer Name]
+Secure Data Access	Ensures that users can only access information permitted by their assigned roles.	[Developer Name]
+9. Developer Assignment Summary
+
+
+The following table summarizes the suggested distribution of development responsibilities.
+
+
+Developer Assignment	Main Responsibilities
+Developer 1	User Authentication and Role Management
+Developer 2	Teacher Dashboard and Task Management
+Developer 3	Student Dashboard and Task Viewing
+Developer 4	Task Submission Management
+Developer 5	Submission Monitoring and Tracking
+Developer 6	Feedback and Evaluation
+Developer 7	Notifications, General System Features, and Integration
+
+
+Note: Developer assignments are placeholders and should be replaced with the actual names of the team members. If the team has fewer members, multiple modules may be assigned to one developer.
+
+
+10. Conclusion
+
+
+The features listed in this document define the main functionalities of the Student Task and Submission Management System. These features aim to provide an organized platform where teachers can manage learning activities, monitor student progress, review submissions, and provide feedback.
+
+
+Students can conveniently access their assigned activities, monitor deadlines, submit their work, and view feedback from their teachers.
+
+
+All developers are expected to implement their assigned features and coordinate with other team members to ensure that the system functions properly as a whole.
